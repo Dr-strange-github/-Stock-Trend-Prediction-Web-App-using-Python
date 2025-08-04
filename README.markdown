@@ -128,5 +128,3 @@ This will start a local web server, and a browser window will open with the app 
 ## Contributing
 Feel free to fork this repository, make improvements, and submit pull requests. Suggestions for enhancing the model, adding new features, or improving the UI are welcome!
 
-## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
